@@ -1,0 +1,11 @@
+fastapi
+groq
+langchain
+langchain-core
+langchain-litellm
+langserve[all]
+litellm
+python-dotenv
+PyYAML
+tiktoken
+uvicorn

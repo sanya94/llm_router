@@ -1,0 +1,21 @@
+llm_router:
+  providers:
+    gemini:
+      model: "gemini-2.5-flash"
+      temperature: 0.7
+      max_tokens: 1000
+    grok:
+      model: "llama-3.3-70b-versatile"
+      temperature: 0.7
+      max_tokens: 2000
+  rules:
+    query_type_keywords:
+      coding: ["code", "python", "function", "script"]
+      general: [] 
+    token_threshold: 600 
+    cost_optimization:
+      gemini_cost_per_token: 0.0001
+      grok_cost_per_token: 0.0002
+      prefer_cheaper_for_short: true
+  logging:
+    level: "INFO"
